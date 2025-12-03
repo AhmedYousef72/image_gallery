@@ -27,6 +27,7 @@ flutter:
 
   assets:
     - assets/images/
+    - assets/screenshots/
 
 # APP ICON CONFIGURATION
 flutter_launcher_icons:
